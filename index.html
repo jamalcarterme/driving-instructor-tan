@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driving Instructor Tan | San Francisco DMV-Ready Driving Lessons</title>
+<meta name="description" content="Driving Instructor Tan offers patient, one-on-one driving lessons in San Francisco, CA. DMV road test prep, flexible scheduling, and free pickup & drop-off. Call +1 415-710-1866.">
+<meta name="keywords" content="driving instructor San Francisco, driving lessons San Francisco, DMV test prep, behind the wheel lessons, driving school 94124, Newhall Street driving instructor">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.drivinginstructortan.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Driving Instructor Tan | San Francisco Driving Lessons">
+<meta property="og:description" content="Patient, DMV-licensed driving instruction in San Francisco. Book your lesson with Tan today.">
+<meta property="og:url" content="https://www.drivinginstructortan.com/">
+<meta property="og:locale" content="en_US">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:      '#1C1F26',
+          asphalt:  '#262A33',
+          steel:    '#4A5568',
+          paper:    '#F6F4EC',
+          plate:    '#FFFFFF',
+          amber:    '#FFB627',
+          'amber-dark': '#E69B00',
+          route:    '#2E8B57',
+        },
+        fontFamily: {
+          display: ['Oswald', 'sans-serif'],
+          body: ['"Work Sans"', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        },
+        keyframes: {
+          fadeInDown: {
+            '0%': { opacity: '0', transform: 'translateY(-20px)' },
+            '100%': { opacity: '1', transform: 'translateY(0)' },
+          },
+          slideInLeft: {
+            '0%': { opacity: '0', transform: 'translateX(-30px)' },
+            '100%': { opacity: '1', transform: 'translateX(0)' },
+          },
+          slideInRight: {
+            '0%': { opacity: '0', transform: 'translateX(30px)' },
+            '100%': { opacity: '1', transform: 'translateX(0)' },
+          },
+          pulse: {
+            '0%, 100%': { opacity: '1' },
+            '50%': { opacity: '0.5' },
+          },
+          bounce: {
+            '0%, 100%': { transform: 'translateY(0)' },
+            '50%': { transform: 'translateY(-10px)' },
+          },
+          wiggle: {
+            '0%, 100%': { transform: 'rotate(0deg)' },
+            '25%': { transform: 'rotate(-2deg)' },
+            '75%': { transform: 'rotate(2deg)' },
+          },
+        },
+        animation: {
+          'fade-in-down': 'fadeInDown 0.6s ease-out',
+          'slide-in-left': 'slideInLeft 0.6s ease-out',
+          'slide-in-right': 'slideInRight 0.6s ease-out',
+          'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          'bounce-slow': 'bounce 2s infinite',
+          'wiggle': 'wiggle 0.5s ease-in-out',
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  body { font-family: 'Work Sans', sans-serif; }
+  h1, h2, h3, .font-display { font-family: 'Oswald', sans-serif; }
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+  /* Lane-line divider: dashed road marking */
+  .lane-divider {
+    height: 6px;
+    background-image: repeating-linear-gradient(90deg, #FFB627 0 34px, transparent 34px 58px);
+    background-size: 92px 6px;
+    animation: laneMove 2s linear infinite;
+  }
+  @keyframes laneMove {
+    from { background-position: 0 0; }
+    to   { background-position: -92px 0; }
+  }
+
+  /* Mile marker eyebrow */
+  .mile-marker { display: flex; align-items: center; gap: 0.75rem; }
+  .mile-marker .stub {
+    height: 2px;
+    width: 2.5rem;
+    background-image: repeating-linear-gradient(90deg, #4A5568 0 6px, transparent 6px 12px);
+    animation: stubMove 3s linear infinite;
+  }
+  @keyframes stubMove {
+    from { background-position: 0 0; }
+    to { background-position: 12px 0; }
+  }
+
+  .badge-plate {
+    border: 2px solid #1C1F26;
+    border-radius: 6px;
+    box-shadow: 2px 2px 0 #1C1F26;
+  }
+
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  .card-hover { 
+    transition: transform .3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow .3s ease;
+  }
+  .card-hover:hover { 
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px -12px rgba(28,31,38,0.4);
+  }
+
+  .steering-spin { 
+    transition: transform .8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-origin: center;
+  }
+  .group:hover .steering-spin { 
+    transform: rotate(360deg) scale(1.1);
+  }
+
+  .icon-image {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FFB627, #E69B00);
+    font-size: 16px;
+    font-weight: bold;
+    animation: bounce-icon 2s ease-in-out infinite;
+    transition: transform 0.3s ease;
+  }
+
+  .icon-image:hover {
+    transform: scale(1.15) rotate(15deg);
+  }
+
+  @keyframes bounce-icon {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+
+  .button-glow {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .button-glow::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    animation: ripple 0.6s ease-out;
+  }
+
+  @keyframes ripple {
+    0% { width: 0; height: 0; opacity: 1; }
+    100% { width: 300px; height: 300px; opacity: 0; }
+  }
+
+  .benefit-card {
+    animation: slideUp 0.6s ease-out backwards;
+  }
+
+  .benefit-card:nth-child(1) { animation-delay: 0.1s; }
+  .benefit-card:nth-child(2) { animation-delay: 0.2s; }
+  .benefit-card:nth-child(3) { animation-delay: 0.3s; }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .review-card {
+    animation: fadeInScale 0.6s ease-out backwards;
+  }
+
+  .review-card:nth-child(1) { animation-delay: 0.1s; }
+  .review-card:nth-child(2) { animation-delay: 0.25s; }
+  .review-card:nth-child(3) { animation-delay: 0.4s; }
+
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .hero-title {
+    animation: fadeInDown 0.8s ease-out;
+  }
+
+  .hero-subtitle {
+    animation: fadeInDown 0.8s ease-out 0.2s backwards;
+  }
+
+  .header-logo {
+    animation: slideInLeft 0.6s ease-out;
+  }
+
+  .nav-link {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: #FFB627;
+    transition: left 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .nav-link:hover::after {
+    left: 0;
+  }
+
+  input:focus, textarea:focus, select:focus { 
+    outline: none; 
+    box-shadow: 0 0 0 3px rgba(255,182,39,0.3), 0 0 15px rgba(255,182,39,0.2); 
+    animation: focusPulse 0.3s ease-out;
+  }
+  a:focus-visible, button:focus-visible { outline: 3px solid #FFB627; outline-offset: 2px; }
+
+  @keyframes focusPulse {
+    from {
+      box-shadow: 0 0 0 0px rgba(255,182,39,0.5);
+    }
+    to {
+      box-shadow: 0 0 0 3px rgba(255,182,39,0.3), 0 0 15px rgba(255,182,39,0.2);
+    }
+  }
+
+  .quote-mark { font-family: 'Oswald', sans-serif; line-height: 0.6; }
+
+  .benefit-image {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    background: linear-gradient(135deg, rgba(255,182,39,0.2), rgba(230,155,0,0.1));
+    border: 2px solid rgba(255,182,39,0.3);
+    animation: iconFloat 3s ease-in-out infinite;
+  }
+
+  .benefit-image:nth-child(2) { animation-delay: 0.3s; }
+  .benefit-image:nth-child(3) { animation-delay: 0.6s; }
+
+  @keyframes iconFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .spinner {
+    animation: spin 2s linear infinite;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #FFB627, #E69B00);
+    color: #1C1F26;
+    font-size: 20px;
+    flex-shrink: 0;
+    animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  }
+
+  .contact-icon:nth-child(1) { animation-delay: 0.1s; }
+  .contact-icon:nth-child(2) { animation-delay: 0.2s; }
+  .contact-icon:nth-child(3) { animation-delay: 0.3s; }
+
+  @keyframes popIn {
+    from {
+      opacity: 0;
+      transform: scale(0) rotate(-180deg);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) rotate(0deg);
+    }
+  }
+
+  .form-input-group {
+    animation: slideInRight 0.6s ease-out backwards;
+  }
+
+  .form-input-group:nth-child(1) { animation-delay: 0.1s; }
+  .form-input-group:nth-child(2) { animation-delay: 0.2s; }
+  .form-input-group:nth-child(3) { animation-delay: 0.3s; }
+
+  button[type="submit"] {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  button[type="submit"]:active {
+    transform: scale(0.98);
+  }
+
+  button[type="submit"]:hover::before {
+    animation: ripple 0.6s ease-out;
+  }
+
+  .success-message {
+    animation: slideInDown 0.4s ease-out;
+  }
+
+  .map-container {
+    animation: zoomIn 0.8s ease-out;
+  }
+
+  @keyframes zoomIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Smooth page transitions */
+  body {
+    animation: pageLoad 0.6s ease-out;
+  }
+
+  @keyframes pageLoad {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Loading animation */
+  .loading-spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(28,31,38,0.2);
+    border-top-color: #1C1F26;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DrivingSchool",
+  "name": "Driving Instructor Tan",
+  "image": "https://www.drivinginstructortan.com/og-image.jpg",
+  "telephone": "+1-415-710-1866",
+  "email": "Yany93088@gmail.com",
+  "url": "https://www.drivinginstructortan.com/",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1880 Newhall St",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94124",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "San Francisco"
+  },
+  "hasMap": "https://maps.app.goo.gl/xK8Jhtbwtz7DGRFP6"
+}
+</script>
+</head>
+
+<body class="bg-paper text-ink antialiased">
+
+<!-- ========== HEADER ========== -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-colors duration-300" data-scrolled="false">
+  <div class="bg-ink/95 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-16">
+      <a href="#top" class="flex items-center gap-3 group header-logo">
+        <div class="steering-spin w-8 h-8 rounded-full bg-gradient-to-br from-amber to-amber-dark flex items-center justify-center text-ink font-bold text-sm">
+          🚗
+        </div>
+        <span class="font-display text-plate text-lg tracking-wide">TAN <span class="text-amber">DRIVING SCHOOL</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 font-mono text-xs tracking-widest text-paper/80">
+        <a href="#benefits" class="nav-link hover:text-amber">BENEFITS</a>
+        <a href="#reviews" class="nav-link hover:text-amber">REVIEWS</a>
+        <a href="#contact" class="nav-link hover:text-amber">CONTACT</a>
+        <a href="#map" class="nav-link hover:text-amber">LOCATION</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+14157101866" class="hidden sm:inline-flex items-center gap-2 bg-amber hover:bg-amber-dark text-ink font-mono text-xs font-semibold tracking-wide px-4 py-2 rounded-md transition-all duration-300 hover:shadow-lg hover:scale-105">
+          CALL (415) 710-1866
+        </a>
+        <button id="menu-btn" class="md:hidden text-paper hover:text-amber transition-colors" aria-label="Open menu" aria-expanded="false">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="lane-divider"></div>
+
+  <!-- mobile menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-ink border-t border-white/10">
+    <nav class="flex flex-col px-5 py-4 gap-4 font-mono text-sm text-paper/90">
+      <a href="#benefits" class="menu-link hover:text-amber transition-colors">BENEFITS</a>
+      <a href="#reviews" class="menu-link hover:text-amber transition-colors">REVIEWS</a>
+      <a href="#contact" class="menu-link hover:text-amber transition-colors">CONTACT</a>
+      <a href="#map" class="menu-link hover:text-amber transition-colors">LOCATION</a>
+      <a href="tel:+14157101866" class="text-amber font-semibold">CALL (415) 710-1866</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<main id="top">
+  <section class="bg-gradient-to-b from-ink via-asphalt to-ink pt-32 pb-20 px-5 sm:px-8 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="font-display text-5xl md:text-6xl text-paper leading-tight mb-6 hero-title">
+        Gain Confidence Behind the <span class="text-amber">Wheel</span>
+      </h1>
+      <p class="font-body text-lg md:text-xl text-paper/80 mb-10 hero-subtitle">
+        Patient, one-on-one driving lessons with a DMV-licensed instructor. Free pickup & drop-off. Serving San Francisco since 2015.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center hero-subtitle">
+        <a href="#contact" class="px-8 py-4 bg-amber hover:bg-amber-dark text-ink font-semibold rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 button-glow">
+          Book a Lesson
+        </a>
+        <a href="tel:+14157101866" class="px-8 py-4 border-2 border-amber text-amber hover:bg-amber/10 font-semibold rounded-lg transition-all duration-300 hover:scale-105">
+          Call (415) 710-1866
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BENEFITS ========== -->
+  <section id="benefits" class="bg-paper py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="mile-marker mb-3 reveal" data-reveal>
+        <span class="stub"></span>
+        <span class="font-mono text-xs tracking-widest text-steel/60">WHY CHOOSE TAN</span>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl text-ink mb-16 reveal" data-reveal>What You'll Get</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="benefit-card bg-white rounded-2xl p-8 border border-ink/5 shadow-sm card-hover reveal" data-reveal>
+          <div class="benefit-image">🎓</div>
+          <h3 class="font-display text-xl mt-6 mb-3">Tailored Instruction</h3>
+          <p class="text-steel leading-relaxed">Lessons customized to your skill level—beginner, practice, or road test prep. We go at your pace.</p>
+        </div>
+
+        <div class="benefit-card bg-white rounded-2xl p-8 border border-ink/5 shadow-sm card-hover reveal" data-reveal>
+          <div class="benefit-image">🚗</div>
+          <h3 class="font-display text-xl mt-6 mb-3">Safe, Well-Maintained Vehicle</h3>
+          <p class="text-steel leading-relaxed">Modern dual-control car with backup brakes. Always clean and inspected for your safety.</p>
+        </div>
+
+        <div class="benefit-card bg-white rounded-2xl p-8 border border-ink/5 shadow-sm card-hover reveal" data-reveal>
+          <div class="benefit-image">⏰</div>
+          <h3 class="font-display text-xl mt-6 mb-3">Flexible Hours</h3>
+          <p class="text-steel leading-relaxed">Morning, evening, or weekend lessons. We offer free pickup and drop-off across San Francisco.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section id="reviews" class="bg-white py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="mile-marker mb-3 reveal" data-reveal>
+        <span class="stub"></span>
+        <span class="font-mono text-xs tracking-widest text-steel/60">STUDENT FEEDBACK</span>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl text-ink mb-16 reveal" data-reveal>What Students Say</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="review-card bg-paper rounded-2xl p-8 border border-ink/10 card-hover reveal" data-reveal>
+          <div class="flex gap-1 mb-4">
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+          </div>
+          <p class="text-ink mb-4 leading-relaxed">
+            <span class="quote-mark text-3xl text-amber">"</span>Tan is the most patient instructor I've ever worked with. He explained everything clearly and made me feel safe. I passed my DMV test on the first try!<span class="quote-mark text-3xl text-amber">"</span>
+          </p>
+          <p class="font-semibold text-sm text-steel">— Michelle R., Bayview</p>
+        </div>
+
+        <div class="review-card bg-paper rounded-2xl p-8 border border-ink/10 card-hover reveal" data-reveal>
+          <div class="flex gap-1 mb-4">
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+          </div>
+          <p class="text-ink mb-4 leading-relaxed">
+            <span class="quote-mark text-3xl text-amber">"</span>Best decision ever. Tan picked me up, took me on the actual DMV test route, and gave me real-world tips. Worth every penny.<span class="quote-mark text-3xl text-amber">"</span>
+          </p>
+          <p class="font-semibold text-sm text-steel">— David L., Potrero Hill</p>
+        </div>
+
+        <div class="review-card bg-paper rounded-2xl p-8 border border-ink/10 card-hover reveal" data-reveal>
+          <div class="flex gap-1 mb-4">
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+            <span class="text-amber text-lg">⭐</span>
+          </div>
+          <p class="text-ink mb-4 leading-relaxed">
+            <span class="quote-mark text-3xl text-amber">"</span>As an adult learner, I was nervous. Tan never made me feel rushed or judged. He's genuinely a great teacher.<span class="quote-mark text-3xl text-amber">"</span>
+          </p>
+          <p class="font-semibold text-sm text-steel">— Sarah M., Mission District</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="bg-paper py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="mile-marker mb-3 reveal" data-reveal>
+        <span class="stub"></span>
+        <span class="font-mono text-xs tracking-widest text-steel/60">GET IN TOUCH</span>
+      </div>
+      <h2 class="font-display text-4xl md:text-5xl text-ink mb-16 reveal" data-reveal>Book Your Lesson</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Contact Form -->
+        <div class="md:col-span-1 reveal" data-reveal>
+          <form id="contact-form" action="https://formsubmit.co/Yany93088@gmail.com" method="POST" class="space-y-4">
+            <div class="form-input-group">
+              <label for="name" class="block text-xs font-mono tracking-wide text-steel mb-2">YOUR NAME *</label>
+              <input type="text" id="name" name="name" required class="w-full rounded-lg border border-ink/15 px-4 py-3 text-sm focus:border-amber transition-all duration-300">
+            </div>
+
+            <div class="form-input-group">
+              <label for="phone" class="block text-xs font-mono tracking-wide text-steel mb-2">PHONE NUMBER *</label>
+              <input type="tel" id="phone" name="phone" required class="w-full rounded-lg border border-ink/15 px-4 py-3 text-sm focus:border-amber transition-all duration-300">
+            </div>
+
+            <div class="form-input-group">
+              <label for="email" class="block text-xs font-mono tracking-wide text-steel mb-2">EMAIL *</label>
+              <input type="email" id="email" name="email" required class="w-full rounded-lg border border-ink/15 px-4 py-3 text-sm focus:border-amber transition-all duration-300">
+            </div>
+
+            <div class="form-input-group">
+              <label for="lesson-type" class="block text-xs font-mono tracking-wide text-steel mb-2">LESSON TYPE *</label>
+              <select id="lesson-type" name="lesson_type" required class="w-full rounded-lg border border-ink/15 px-4 py-3 text-sm focus:border-amber transition-all duration-300">
+                <option>Beginner — first time driving</option>
+                <option>Behind-the-wheel practice</option>
+                <option>Road test / DMV prep</option>
+                <option>Adult refresher lesson</option>
+              </select>
+            </div>
+
+            <div class="form-input-group">
+              <label for="message" class="block text-xs font-mono tracking-wide text-steel mb-2">MESSAGE (OPTIONAL)</label>
+              <textarea id="message" name="message" rows="3" class="w-full rounded-lg border border-ink/15 px-4 py-3 text-sm focus:border-amber transition-all duration-300" placeholder="Preferred days/times, pickup location, DMV test date, etc."></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-amber hover:bg-amber-dark text-ink font-semibold py-3.5 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 button-glow">
+              Request a Lesson
+            </button>
+            <p id="form-status" class="text-sm font-mono" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Contact Details & Hours -->
+        <div class="md:col-span-2 space-y-8 reveal" data-reveal>
+          <!-- Contact Details -->
+          <div class="bg-ink text-paper rounded-2xl p-8">
+            <h3 class="font-display uppercase text-2xl mb-6 text-amber">Contact Details</h3>
+            <ul class="space-y-6">
+              <li class="flex gap-4 items-start">
+                <div class="contact-icon">☎️</div>
+                <div>
+                  <p class="text-xs font-mono tracking-widest text-paper/60 mb-1">PHONE</p>
+                  <a href="tel:+14157101866" class="text-paper hover:text-amber transition-colors font-semibold">+1 415-710-1866</a>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <p class="text-xs font-mono tracking-widest text-paper/60 mb-1">EMAIL</p>
+                  <a href="mailto:Yany93088@gmail.com" class="text-paper hover:text-amber transition-colors font-semibold break-all">Yany93088@gmail.com</a>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <p class="text-xs font-mono tracking-widest text-paper/60 mb-1">LOCATION</p>
+                  <p class="text-paper font-semibold">1880 Newhall St<br>San Francisco, CA 94124</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Hours -->
+          <div class="bg-white rounded-2xl p-8 border border-ink/5">
+            <h3 class="font-display uppercase text-2xl mb-6">Operating Hours</h3>
+            <dl class="font-mono text-sm space-y-3 text-steel">
+              <div class="flex justify-between items-center p-3 rounded-lg hover:bg-paper transition-colors">
+                <dt class="font-semibold">Mon – Fri</dt>
+                <dd class="text-ink font-bold">8:00 AM – 7:00 PM</dd>
+              </div>
+              <div class="flex justify-between items-center p-3 rounded-lg hover:bg-paper transition-colors">
+                <dt class="font-semibold">Saturday</dt>
+                <dd class="text-ink font-bold">9:00 AM – 5:00 PM</dd>
+              </div>
+              <div class="flex justify-between items-center p-3 rounded-lg hover:bg-paper transition-colors">
+                <dt class="font-semibold">Sunday</dt>
+                <dd class="text-ink font-bold">By appointment</dd>
+              </div>
+            </dl>
+            <p class="text-xs text-steel/70 mt-6 p-4 bg-paper/50 rounded-lg">Hours shown are typical — confirm exact availability by phone before booking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAP ========== -->
+  <section id="map" class="bg-ink py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="mile-marker mb-3 reveal" data-reveal>
+        <span class="stub" style="background-image: repeating-linear-gradient(90deg, rgba(246,244,236,.4) 0 6px, transparent 6px 12px);"></span>
+        <span class="font-mono text-xs tracking-widest text-paper/60">FIND US</span>
+      </div>
+      <h2 class="font-display uppercase text-4xl md:text-5xl text-paper mb-8 reveal" data-reveal>Serving San Francisco<br>from Newhall St</h2>
+      <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl map-container reveal" data-reveal>
+        <iframe
+          title="Map showing Driving Instructor Tan location at 1880 Newhall St, San Francisco, CA 94124"
+          src="https://maps.google.com/maps?q=1880%20Newhall%20St%2C%20San%20Francisco%2C%20CA%2094124&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="450" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <a href="https://maps.app.goo.gl/xK8Jhtbwtz7DGRFP6" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-6 text-amber font-mono text-xs tracking-wide hover:text-paper transition-all duration-300 hover:gap-3">
+        OPEN IN GOOGLE MAPS →
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-asphalt text-paper/70 py-12 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded-full bg-gradient-to-br from-amber to-amber-dark flex items-center justify-center text-ink font-bold text-sm">
+        🚗
+      </div>
+      <span class="font-display uppercase text-paper text-sm tracking-wide">Tan Driving School</span>
+    </div>
+    <nav class="flex flex-wrap gap-6 font-mono text-xs tracking-wide">
+      <a href="#benefits" class="hover:text-amber transition-colors duration-300">Benefits</a>
+      <a href="#reviews" class="hover:text-amber transition-colors duration-300">Reviews</a>
+      <a href="#contact" class="hover:text-amber transition-colors duration-300">Contact</a>
+      <a href="#map" class="hover:text-amber transition-colors duration-300">Location</a>
+    </nav>
+    <div class="font-mono text-xs">
+      © <span id="year"></span> Driving Instructor Tan · San Francisco, CA
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 mt-6 text-[11px] text-paper/40">
+    Site design &amp; build by King Praise Web Design.
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  document.querySelectorAll('.menu-link').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // Header shadow on scroll
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('shadow-lg', window.scrollY > 10);
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced) {
+    revealEls.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  }
+
+  // Contact form — AJAX submit via formsubmit.co, no page reload
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    status.textContent = '';
+    status.className = 'mt-3 text-sm font-mono';
+
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        status.textContent = "✓ Request sent — Tan will get back to you shortly.";
+        status.classList.add('text-route', 'success-message');
+        form.reset();
+      } else {
+        throw new Error('Network response was not ok');
+      }
+    } catch (err) {
+      status.textContent = "Couldn't send automatically — please call +1 415-710-1866 or email Yany93088@gmail.com directly.";
+      status.classList.add('text-red-600');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Request a Lesson';
+    }
+  });
+</script>
+</body>
+</html>
